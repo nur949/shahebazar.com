@@ -1,58 +1,166 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/uploads/brand/logo-full-en.png" alt="Shahe Bazar" width="560">
 </p>
 
-## About Laravel
+<h3 align="center">Royal Choice. Everyday Value.</h3>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+  Online grocery and daily needs store for Bangladesh: groceries, fresh fish and meat,<br>
+  baby care, beauty, gadgets and home essentials, delivered with cash on delivery.
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center">
+  <a href="https://shahebazar.com"><b>shahebazar.com</b></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.facebook.com/shahebazar">Facebook</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/company/shahe-bazar">LinkedIn</a>
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 13">
+  <img src="https://img.shields.io/badge/PHP-8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3">
+  <img src="https://img.shields.io/badge/MySQL-utf8mb4-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Alpine.js-CSP_build-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=white" alt="Alpine.js">
+  <img src="https://img.shields.io/badge/Admin-Tabler-206BC4?style=flat-square" alt="Tabler admin">
+</p>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Screenshots
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+<p align="center">
+  <img src="docs/screenshots/home-desktop.jpg" alt="Home page" width="100%">
+</p>
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/category-desktop.jpg" alt="Category page"></td>
+    <td width="50%"><img src="docs/screenshots/product-desktop.jpg" alt="Product page"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Category with sub-category filters and sorting</sub></td>
+    <td align="center"><sub>Product with size options, delivery estimate and payment methods</sub></td>
+  </tr>
+</table>
 
-## Agentic Development
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/home-mobile.jpg" alt="Home on mobile" width="300"></td>
+    <td width="50%" align="center"><img src="docs/screenshots/product-mobile.jpg" alt="Product on mobile" width="300"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Mobile home with bottom navigation</sub></td>
+    <td align="center"><sub>Mobile product page</sub></td>
+  </tr>
+</table>
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
+
+## What it does
+
+### Storefront
+
+| Area | Details |
+|---|---|
+| Catalogue | Categories with one level of sub-categories, brands, size or weight variants (`label\|price\|offer price`), colours, hot deals with countdown, new and best sellers |
+| Shopping | AJAX cart and drawer, quick view, wishlist, coupons, buy-more discounts, restock alerts, product reviews |
+| Checkout | Cash on delivery, manual bKash and Nagad with sender number and TrxID, inside or outside Dhaka delivery charge, order tracking |
+| Wholesale | Separate wholesale price list with minimum quantity |
+| Landing pages | Single-product landing pages with their own order form |
+| Accounts | Customer sign up by mobile number, order history, returns and exchanges |
+| Content | CMS pages, FAQ, store locations, contact form, newsletter, sitemap, Bangla rendering with a Hind Siliguri fallback |
+
+### Admin panel
+
+| Area | Details |
+|---|---|
+| Orders | Status flow with stock sync, call center assignment, incomplete order recovery, printable A4 invoice with MRP, line discount and totals |
+| Couriers | Steadfast, Pathao and Carrybee booking from the order page, bulk Steadfast booking |
+| Mail | Company mailboxes (sales, info, and more) read and sent over IMAP and SMTP: folders, search, reply, forward, attachments, sanitized HTML in a sandboxed frame |
+| Catalogue and content | Generic CRUD driven by `config/admin.php`, hero slides, promo banners, testimonials, pages |
+| Settings | Every heading and section editable from `config/settings.php` tabs, secret fields never echoed back |
+| Team | Users, roles and per-section permissions, IP and device blocking, reports |
+
+---
+
+## Tech stack
+
+- **Backend:** Laravel 13, PHP 8.3, MySQL (utf8mb4), timezone `Asia/Dhaka`
+- **Storefront:** Blade, hand-written CSS in `public/assets/site/site.css`, Alpine.js CSP build in `public/assets/site/ui.js`, no build step
+- **Admin:** Tabler, Quill editor, `public/assets/admin`
+- **Mail:** PHP `imap` extension plus Laravel SMTP mailer (no extra package)
+- **Security:** strict CSP with per-request nonces, Symfony HTML sanitizer for rich text and received mail, rate-limited auth and forms, private uploads, encrypted secrets at rest
+
+---
+
+## Run locally
 
 ```bash
-composer require laravel/boost --dev
+git clone https://github.com/nur949/shahebazar.com.git
+cd shahebazar.com
 
-php artisan boost:install
+composer install
+cp .env.example .env
+php artisan key:generate
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Set your database in `.env` (MySQL, utf8mb4) and pick an admin password:
 
-## Contributing
+```dotenv
+DB_DATABASE=shahibazaar
+DB_USERNAME=root
+DB_PASSWORD=
+SEED_ADMIN_PASSWORD=choose-a-strong-password
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Then build the demo store and start it:
 
-## Code of Conduct
+```bash
+php artisan migrate --seed
+php artisan serve --port=8030
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+| URL | What |
+|---|---|
+| `http://127.0.0.1:8030` | Storefront |
+| `http://127.0.0.1:8030/admin` | Admin, `admin@shahibazaar.com` with your `SEED_ADMIN_PASSWORD` |
 
-## Security Vulnerabilities
+> The Mail section needs the PHP `imap` extension and real mailboxes on the server. Locally, run its tests with
+> `php -d extension=imap artisan test --filter=AdminMailTest`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## Project layout
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```
+app/
+  Http/Controllers/          Storefront: Shop, Cart, Checkout, Page, Account, Wholesale, Landing
+  Http/Controllers/Admin/    Orders, couriers, mail, settings, users and the generic ResourceController
+  Support/                   Cart, Courier/*, MailboxClient, Sanitizer, Uploader, helpers
+config/
+  admin.php                  Admin resources: fields, columns, filters
+  settings.php               Settings tabs shown in the admin
+public/assets/
+  site/                      Storefront CSS and Alpine components
+  admin/                     Admin CSS and JS
+resources/views/
+  site/                      Storefront pages and lazy home sections
+  admin/                     Admin screens, invoice, mail
+database/seeders/            Demo catalogue, pages and settings
+docs/screenshots/            Images used in this README
+```
+
+---
+
+## Deployment notes
+
+- Production runs with `APP_DEBUG=false`, config, route and view caches, and OPcache.
+- After uploading changed files, clear `bootstrap/cache/{routes,config}*.php`, then run `config:cache`, `route:cache`, `view:clear` and `view:cache`.
+- `.env`, the database, sessions and logs are never committed. Mailbox and courier credentials live in the database, encrypted with `APP_KEY`, so keep the same key when moving servers.
+
+---
+
+<p align="center">
+  <sub>Developed by <a href="https://faraitltd.com">Fara IT Fusion Ltd.</a></sub>
+</p>

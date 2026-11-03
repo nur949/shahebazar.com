@@ -1,0 +1,301 @@
+<?php
+
+/*
+| Demo catalogue for Shahe Bazar. Used by DatabaseSeeder and by the image
+| fetch script (database/seeders/fetch-images.php). Replace with real stock.
+|
+| Product keys: name, sub (sub-category name), price, sale (nullable), unit,
+| stock, img (photo search phrase), variants (label|price|sale lines),
+| colors, flags (featured, new, hot), brand.
+*/
+
+return [
+    [
+        'name' => 'Food', 'slug' => 'food', 'icon' => 'leaf', 'home' => true,
+        'tagline' => 'Pure honey, ghee, dates and pantry essentials',
+        'subs' => ['Honey', 'Ghee & Butter', 'Dates', 'Nuts & Dry Fruits', 'Oil', 'Spices', 'Tea & Coffee'],
+        'img' => 'honey jar',
+        'products' => [
+            ['name' => 'Sundarban Natural Honey', 'sub' => 'Honey', 'price' => 650, 'sale' => 590, 'unit' => '500 gm', 'img' => 'honey jar', 'variants' => ['500 gm|650|590', '1 kg|1250|1120'], 'flags' => ['featured', 'hot'], 'brand' => 'Shahe Select'],
+            ['name' => 'Mustard Flower Honey', 'sub' => 'Honey', 'price' => 520, 'sale' => null, 'unit' => '500 gm', 'img' => 'honey dipper', 'variants' => ['500 gm|520|', '1 kg|990|'], 'flags' => ['new']],
+            ['name' => 'Pure Cow Ghee', 'sub' => 'Ghee & Butter', 'price' => 950, 'sale' => 890, 'unit' => '500 gm', 'img' => 'ghee', 'variants' => ['250 gm|490|460', '500 gm|950|890', '1 kg|1850|1720'], 'flags' => ['featured', 'hot'], 'brand' => 'Shahe Select'],
+            ['name' => 'Ajwa Dates Premium', 'sub' => 'Dates', 'price' => 1450, 'sale' => 1290, 'unit' => '500 gm', 'img' => 'dates fruit', 'variants' => ['500 gm|1450|1290', '1 kg|2800|2490'], 'flags' => ['featured']],
+            ['name' => 'Medjool Dates Jumbo', 'sub' => 'Dates', 'price' => 1650, 'sale' => null, 'unit' => '500 gm', 'img' => 'medjool dates', 'flags' => ['new']],
+            ['name' => 'Roasted Cashew Nuts', 'sub' => 'Nuts & Dry Fruits', 'price' => 780, 'sale' => 720, 'unit' => '500 gm', 'img' => 'cashew nuts', 'variants' => ['250 gm|400|370', '500 gm|780|720']],
+            ['name' => 'California Almonds', 'sub' => 'Nuts & Dry Fruits', 'price' => 690, 'sale' => null, 'unit' => '500 gm', 'img' => 'almonds'],
+            ['name' => 'Cold Pressed Mustard Oil', 'sub' => 'Oil', 'price' => 340, 'sale' => 310, 'unit' => '1 litre', 'img' => 'mustard oil bottle', 'variants' => ['1 litre|340|310', '5 litre|1650|1520'], 'flags' => ['hot']],
+            ['name' => 'Extra Virgin Olive Oil', 'sub' => 'Oil', 'price' => 1150, 'sale' => 990, 'unit' => '500 ml', 'img' => 'olive oil bottle'],
+            ['name' => 'Kashmiri Saffron', 'sub' => 'Spices', 'price' => 850, 'sale' => null, 'unit' => '2 gm', 'img' => 'saffron'],
+            ['name' => 'Sylhet Premium Black Tea', 'sub' => 'Tea & Coffee', 'price' => 290, 'sale' => 260, 'unit' => '400 gm', 'img' => 'black tea leaves'],
+        ],
+    ],
+    [
+        'name' => 'Gadget', 'slug' => 'gadget', 'icon' => 'headphones', 'home' => true,
+        'tagline' => 'Chargers, audio, wearables and everyday tech',
+        'subs' => ['Charger', 'Power Bank', 'Head Phone', 'Microphone', 'Airbuds', 'Multi-Plug', 'Speaker', 'Watch', 'Hair Dryer'],
+        'img' => 'headphones',
+        'products' => [
+            ['name' => '65W GaN Fast Charger', 'sub' => 'Charger', 'price' => 2450, 'sale' => 1990, 'unit' => '1 pc', 'img' => 'phone charger', 'flags' => ['featured', 'hot'], 'colors' => ['White|#f2f2f2', 'Black|#1d1d1f']],
+            ['name' => '20000mAh Power Bank', 'sub' => 'Power Bank', 'price' => 2890, 'sale' => 2490, 'unit' => '1 pc', 'img' => 'phone charging', 'flags' => ['hot']],
+            ['name' => 'Wireless Over-Ear Headphone', 'sub' => 'Head Phone', 'price' => 3500, 'sale' => 2950, 'unit' => '1 pc', 'img' => 'headphones', 'flags' => ['featured'], 'colors' => ['Black|#1d1d1f', 'Silver|#c8c8c8']],
+            ['name' => 'Studio Condenser Microphone', 'sub' => 'Microphone', 'price' => 4200, 'sale' => null, 'unit' => '1 pc', 'img' => 'condenser microphone', 'flags' => ['new']],
+            ['name' => 'True Wireless Airbuds Pro', 'sub' => 'Airbuds', 'price' => 2200, 'sale' => 1750, 'unit' => '1 pair', 'img' => 'wireless earbuds', 'flags' => ['featured', 'hot']],
+            ['name' => 'Smart Multi-Plug with USB', 'sub' => 'Multi-Plug', 'price' => 950, 'sale' => 850, 'unit' => '1 pc', 'img' => 'power strip'],
+            ['name' => 'Portable Bluetooth Speaker', 'sub' => 'Speaker', 'price' => 2650, 'sale' => 2290, 'unit' => '1 pc', 'img' => 'bluetooth speaker', 'flags' => ['new']],
+            ['name' => 'Smart Watch Series 8', 'sub' => 'Watch', 'price' => 3990, 'sale' => 3290, 'unit' => '1 pc', 'img' => 'smartwatch', 'colors' => ['Black|#1d1d1f', 'Rose Gold|#d8a79a']],
+            ['name' => 'Ionic Hair Dryer 2000W', 'sub' => 'Hair Dryer', 'price' => 2350, 'sale' => null, 'unit' => '1 pc', 'img' => 'hair dryer'],
+        ],
+    ],
+    [
+        'name' => 'Home Appliances', 'slug' => 'home-appliances', 'icon' => 'home', 'home' => false,
+        'tagline' => 'Make every room work a little better',
+        'subs' => ['Fan', 'Iron', 'Air Purifier', 'Vacuum Cleaner', 'Room Heater'],
+        'img' => 'vacuum cleaner',
+        'products' => [
+            ['name' => 'Rechargeable Table Fan', 'sub' => 'Fan', 'price' => 3200, 'sale' => 2850, 'unit' => '1 pc', 'img' => 'fan', 'flags' => ['hot']],
+            ['name' => 'Steam Iron 2200W', 'sub' => 'Iron', 'price' => 2450, 'sale' => null, 'unit' => '1 pc', 'img' => 'clothes iron'],
+            ['name' => 'Cordless Vacuum Cleaner', 'sub' => 'Vacuum Cleaner', 'price' => 8900, 'sale' => 7490, 'unit' => '1 pc', 'img' => 'vacuum cleaner', 'flags' => ['featured']],
+        ],
+    ],
+    [
+        'name' => 'Kitchen Appliances', 'slug' => 'kitchen-appliances', 'icon' => 'pot', 'home' => true,
+        'tagline' => 'Blenders, cookers and smart kitchen helpers',
+        'subs' => ['Blender', 'Rice Cooker', 'Electric Kettle', 'Air Fryer', 'Induction Cooker'],
+        'img' => 'blender kitchen',
+        'products' => [
+            ['name' => '3 in 1 Blender and Grinder', 'sub' => 'Blender', 'price' => 4500, 'sale' => 3890, 'unit' => '1 pc', 'img' => 'blender', 'flags' => ['featured', 'hot']],
+            ['name' => 'Digital Rice Cooker 1.8L', 'sub' => 'Rice Cooker', 'price' => 3600, 'sale' => null, 'unit' => '1 pc', 'img' => 'rice cooker'],
+            ['name' => 'Stainless Electric Kettle', 'sub' => 'Electric Kettle', 'price' => 1450, 'sale' => 1250, 'unit' => '1.7 litre', 'img' => 'electric kettle', 'flags' => ['new']],
+            ['name' => 'Digital Air Fryer 5L', 'sub' => 'Air Fryer', 'price' => 9500, 'sale' => 7990, 'unit' => '1 pc', 'img' => 'air fryer', 'flags' => ['featured']],
+        ],
+    ],
+    [
+        'name' => 'Healthcare', 'slug' => 'healthcare', 'icon' => 'heart-pulse', 'home' => false,
+        'tagline' => 'Monitors and essentials for family health',
+        'subs' => ['BP Monitor', 'Thermometer', 'Nebulizer', 'First Aid'],
+        'img' => 'blood pressure monitor',
+        'products' => [
+            ['name' => 'Digital BP Monitor', 'sub' => 'BP Monitor', 'price' => 2950, 'sale' => 2590, 'unit' => '1 pc', 'img' => 'blood pressure monitor', 'flags' => ['hot']],
+            ['name' => 'Infrared Thermometer', 'sub' => 'Thermometer', 'price' => 1350, 'sale' => null, 'unit' => '1 pc', 'img' => 'thermometer'],
+            ['name' => 'Family First Aid Box', 'sub' => 'First Aid', 'price' => 890, 'sale' => 790, 'unit' => '1 box', 'img' => 'first aid kit'],
+        ],
+    ],
+    [
+        'name' => 'Toys', 'slug' => 'toys', 'icon' => 'puzzle', 'home' => false,
+        'tagline' => 'Play that teaches, builds and delights',
+        'subs' => ['Educational', 'Remote Control', 'Soft Toys', 'Puzzles'],
+        'img' => 'wooden toys',
+        'products' => [
+            ['name' => 'Wooden Building Blocks Set', 'sub' => 'Educational', 'price' => 1250, 'sale' => 990, 'unit' => '50 pcs', 'img' => 'wooden blocks toy', 'flags' => ['new']],
+            ['name' => 'Remote Control Racing Car', 'sub' => 'Remote Control', 'price' => 1850, 'sale' => null, 'unit' => '1 pc', 'img' => 'toy car'],
+            ['name' => 'Teddy Bear Large', 'sub' => 'Soft Toys', 'price' => 1100, 'sale' => 950, 'unit' => '1 pc', 'img' => 'teddy bear'],
+        ],
+    ],
+    [
+        'name' => 'Hygiene', 'slug' => 'hygiene', 'icon' => 'droplet', 'home' => false,
+        'tagline' => 'Clean home, clean hands',
+        'subs' => ['Hand Wash', 'Sanitizer', 'Tissue', 'Detergent'],
+        'img' => 'liquid soap',
+        'products' => [
+            ['name' => 'Herbal Hand Wash Refill', 'sub' => 'Hand Wash', 'price' => 220, 'sale' => 195, 'unit' => '500 ml', 'img' => 'hand soap', 'flags' => ['hot']],
+            ['name' => 'Soft Facial Tissue Box', 'sub' => 'Tissue', 'price' => 160, 'sale' => null, 'unit' => '150 sheets', 'img' => 'tissue box'],
+            ['name' => 'Liquid Laundry Detergent', 'sub' => 'Detergent', 'price' => 480, 'sale' => 430, 'unit' => '2 litre', 'img' => 'laundry detergent'],
+        ],
+    ],
+    [
+        'name' => 'Pet Care', 'slug' => 'pet-care', 'icon' => 'paw', 'home' => false,
+        'tagline' => 'Food and care for the ones who wait at the door',
+        'subs' => ['Cat Food', 'Dog Food', 'Pet Accessories'],
+        'img' => 'cat food',
+        'products' => [
+            ['name' => 'Premium Adult Cat Food', 'sub' => 'Cat Food', 'price' => 1450, 'sale' => 1320, 'unit' => '1.2 kg', 'img' => 'cat food bowl', 'flags' => ['new']],
+            ['name' => 'Chicken Dog Food', 'sub' => 'Dog Food', 'price' => 1800, 'sale' => null, 'unit' => '2 kg', 'img' => 'dog food bowl'],
+            ['name' => 'Pet Grooming Brush', 'sub' => 'Pet Accessories', 'price' => 450, 'sale' => 390, 'unit' => '1 pc', 'img' => 'dog grooming'],
+        ],
+    ],
+    [
+        'name' => 'Color Cosmetics', 'slug' => 'color-cosmetics', 'icon' => 'sparkle', 'home' => true,
+        'tagline' => 'Authentic makeup from trusted brands',
+        'subs' => ['Lipstick', 'Foundation', 'Eye Makeup', 'Nail Polish'],
+        'img' => 'lipstick',
+        'products' => [
+            ['name' => 'Velvet Matte Lipstick', 'sub' => 'Lipstick', 'price' => 850, 'sale' => 720, 'unit' => '3.5 gm', 'img' => 'lipstick', 'flags' => ['featured', 'hot'], 'colors' => ['Ruby|#9b111e', 'Nude|#c99a86', 'Berry|#7a2c49']],
+            ['name' => 'Liquid Foundation SPF 20', 'sub' => 'Foundation', 'price' => 1250, 'sale' => null, 'unit' => '30 ml', 'img' => 'makeup foundation'],
+            ['name' => 'Eyeshadow Palette 12 Shades', 'sub' => 'Eye Makeup', 'price' => 1450, 'sale' => 1190, 'unit' => '1 pc', 'img' => 'eyeshadow palette', 'flags' => ['new']],
+            ['name' => 'Gel Nail Polish', 'sub' => 'Nail Polish', 'price' => 380, 'sale' => 320, 'unit' => '10 ml', 'img' => 'nail polish', 'colors' => ['Crimson|#a3122a', 'Blush|#e8b4b8', 'Emerald|#11694a']],
+        ],
+    ],
+    [
+        'name' => 'Tools', 'slug' => 'tools', 'icon' => 'wrench', 'home' => false,
+        'tagline' => 'Hand tools and power tools for every fix',
+        'subs' => ['Hand Tools', 'Power Tools', 'Measuring'],
+        'img' => 'tools',
+        'products' => [
+            ['name' => 'Cordless Drill Machine 12V', 'sub' => 'Power Tools', 'price' => 4800, 'sale' => 4250, 'unit' => '1 set', 'img' => 'cordless drill', 'flags' => ['hot']],
+            ['name' => 'Screwdriver Set 32 in 1', 'sub' => 'Hand Tools', 'price' => 690, 'sale' => null, 'unit' => '1 set', 'img' => 'screwdriver set'],
+            ['name' => 'Measuring Tape 5m', 'sub' => 'Measuring', 'price' => 280, 'sale' => 240, 'unit' => '1 pc', 'img' => 'tape measure'],
+        ],
+    ],
+    [
+        'name' => 'Computer Accessories', 'slug' => 'computer-accessories', 'icon' => 'monitor', 'home' => false,
+        'tagline' => 'Keyboards, mice, storage and networking',
+        'subs' => ['Keyboard', 'Mouse', 'Pendrive', 'Router', 'Webcam'],
+        'img' => 'computer keyboard',
+        'products' => [
+            ['name' => 'Mechanical Keyboard RGB', 'sub' => 'Keyboard', 'price' => 3900, 'sale' => 3350, 'unit' => '1 pc', 'img' => 'keyboard', 'flags' => ['featured']],
+            ['name' => 'Wireless Silent Mouse', 'sub' => 'Mouse', 'price' => 850, 'sale' => 690, 'unit' => '1 pc', 'img' => 'computer mouse', 'flags' => ['hot']],
+            ['name' => 'USB 3.2 Pendrive 64GB', 'sub' => 'Pendrive', 'price' => 790, 'sale' => null, 'unit' => '1 pc', 'img' => 'usb flash drive'],
+            ['name' => 'Dual Band WiFi Router', 'sub' => 'Router', 'price' => 2950, 'sale' => 2690, 'unit' => '1 pc', 'img' => 'router'],
+        ],
+    ],
+    [
+        'name' => 'Life Style', 'slug' => 'life-style', 'icon' => 'bag', 'home' => false,
+        'tagline' => 'Bags, wallets, eyewear and fragrance',
+        'subs' => ['Bags', 'Wallets', 'Sunglasses', 'Perfume'],
+        'img' => 'leather wallet',
+        'products' => [
+            ['name' => 'Genuine Leather Wallet', 'sub' => 'Wallets', 'price' => 1450, 'sale' => 1190, 'unit' => '1 pc', 'img' => 'leather wallet', 'flags' => ['featured'], 'colors' => ['Brown|#6b4a32', 'Black|#1d1d1f']],
+            ['name' => 'Polarized Sunglasses', 'sub' => 'Sunglasses', 'price' => 1650, 'sale' => null, 'unit' => '1 pc', 'img' => 'sunglasses'],
+            ['name' => 'Oud Attar Concentrated', 'sub' => 'Perfume', 'price' => 950, 'sale' => 850, 'unit' => '12 ml', 'img' => 'perfume bottle', 'flags' => ['new']],
+            ['name' => 'Canvas Travel Backpack', 'sub' => 'Bags', 'price' => 2250, 'sale' => 1890, 'unit' => '1 pc', 'img' => 'backpack'],
+        ],
+    ],
+    [
+        'name' => 'Daily Grocery', 'slug' => 'daily-grocery', 'icon' => 'basket', 'home' => true,
+        'tagline' => 'Rice, lentils, flour and the weekly shop',
+        'subs' => ['Rice', 'Lentils', 'Flour', 'Sugar & Salt', 'Beverages'],
+        'img' => 'grocery',
+        'products' => [
+            ['name' => 'Chinigura Aromatic Rice', 'sub' => 'Rice', 'price' => 165, 'sale' => 150, 'unit' => '1 kg', 'img' => 'rice grains', 'variants' => ['1 kg|165|150', '5 kg|800|720'], 'flags' => ['featured', 'hot']],
+            ['name' => 'Miniket Rice Premium', 'sub' => 'Rice', 'price' => 85, 'sale' => null, 'unit' => '1 kg', 'img' => 'white rice', 'variants' => ['5 kg|420|', '25 kg|2050|']],
+            ['name' => 'Deshi Masoor Dal', 'sub' => 'Lentils', 'price' => 145, 'sale' => 135, 'unit' => '1 kg', 'img' => 'red lentils'],
+            ['name' => 'Whole Wheat Atta', 'sub' => 'Flour', 'price' => 75, 'sale' => null, 'unit' => '2 kg', 'img' => 'flour'],
+            ['name' => 'Organic Brown Sugar', 'sub' => 'Sugar & Salt', 'price' => 190, 'sale' => 175, 'unit' => '1 kg', 'img' => 'brown sugar', 'flags' => ['new']],
+        ],
+    ],
+    [
+        'name' => 'Stationary', 'slug' => 'stationary', 'icon' => 'pen', 'home' => false,
+        'tagline' => 'Notebooks, pens and desk supplies',
+        'subs' => ['Notebooks', 'Pens', 'Office Supplies'],
+        'img' => 'notebook pen',
+        'products' => [
+            ['name' => 'Hardcover Ruled Notebook', 'sub' => 'Notebooks', 'price' => 280, 'sale' => 240, 'unit' => '200 pages', 'img' => 'notebook'],
+            ['name' => 'Gel Pen Pack of 10', 'sub' => 'Pens', 'price' => 200, 'sale' => null, 'unit' => '10 pcs', 'img' => 'pens', 'flags' => ['hot']],
+            ['name' => 'Desk Organizer Set', 'sub' => 'Office Supplies', 'price' => 650, 'sale' => 550, 'unit' => '1 set', 'img' => 'desk organizer'],
+        ],
+    ],
+    [
+        'name' => 'Books', 'slug' => 'books', 'icon' => 'book', 'home' => false,
+        'tagline' => 'Islamic, fiction, children and academic titles',
+        'subs' => ['Islamic', 'Fiction', 'Children', 'Academic'],
+        'img' => 'books stack',
+        'products' => [
+            ['name' => 'Classic Fiction Collection', 'sub' => 'Fiction', 'price' => 950, 'sale' => 790, 'unit' => '3 books', 'img' => 'books', 'flags' => ['featured']],
+            ['name' => 'Children Picture Book Set', 'sub' => 'Children', 'price' => 650, 'sale' => null, 'unit' => '5 books', 'img' => 'kids reading'],
+            ['name' => 'Islamic History Hardcover', 'sub' => 'Islamic', 'price' => 720, 'sale' => 650, 'unit' => '1 book', 'img' => 'books library'],
+        ],
+    ],
+    [
+        'name' => 'Electrical & Electronics', 'slug' => 'electrical-electronics', 'icon' => 'bolt', 'home' => false,
+        'tagline' => 'Lighting, switches, cables and power',
+        'subs' => ['LED Bulb', 'Switch & Socket', 'Cable', 'Extension'],
+        'img' => 'light bulb',
+        'products' => [
+            ['name' => 'LED Bulb 12W Pack of 4', 'sub' => 'LED Bulb', 'price' => 780, 'sale' => 650, 'unit' => '4 pcs', 'img' => 'led bulb', 'flags' => ['hot']],
+            ['name' => 'Smart WiFi Socket', 'sub' => 'Switch & Socket', 'price' => 1150, 'sale' => null, 'unit' => '1 pc', 'img' => 'wall socket', 'flags' => ['new']],
+            ['name' => 'Copper House Wire 1.5mm', 'sub' => 'Cable', 'price' => 2450, 'sale' => 2290, 'unit' => '90 m', 'img' => 'copper cable'],
+        ],
+    ],
+    [
+        'name' => 'Sexual Wellbeing', 'slug' => 'sexual-wellbeing', 'icon' => 'shield', 'home' => false,
+        'tagline' => 'Private, discreet and genuine wellness care',
+        'subs' => ['Intimate Care', 'Wellness'],
+        'img' => 'skincare bottle',
+        'products' => [
+            ['name' => 'Gentle Intimate Wash', 'sub' => 'Intimate Care', 'price' => 450, 'sale' => 399, 'unit' => '200 ml', 'img' => 'skincare bottle'],
+            ['name' => 'Herbal Wellness Capsules', 'sub' => 'Wellness', 'price' => 1200, 'sale' => null, 'unit' => '60 caps', 'img' => 'herbal supplement'],
+        ],
+    ],
+    [
+        'name' => 'Food Supplement', 'slug' => 'food-supplement', 'icon' => 'pill', 'home' => false,
+        'tagline' => 'Vitamins, protein and herbal support',
+        'subs' => ['Vitamins', 'Protein', 'Herbal'],
+        'img' => 'vitamins',
+        'products' => [
+            ['name' => 'Multivitamin Daily 60 Tablets', 'sub' => 'Vitamins', 'price' => 890, 'sale' => 790, 'unit' => '60 tabs', 'img' => 'vitamin pills', 'flags' => ['hot']],
+            ['name' => 'Whey Protein Chocolate', 'sub' => 'Protein', 'price' => 6500, 'sale' => 5890, 'unit' => '2 lb', 'img' => 'protein shake', 'flags' => ['featured']],
+            ['name' => 'Moringa Leaf Powder', 'sub' => 'Herbal', 'price' => 350, 'sale' => null, 'unit' => '200 gm', 'img' => 'matcha', 'flags' => ['new']],
+        ],
+    ],
+    [
+        'name' => 'Baby Care', 'slug' => 'baby-care', 'icon' => 'baby', 'home' => true,
+        'tagline' => 'Gentle care for little ones',
+        'subs' => ['Diapers', 'Baby Food', 'Baby Skin Care', 'Feeding'],
+        'img' => 'baby bottle',
+        'products' => [
+            ['name' => 'Ultra Soft Baby Diapers', 'sub' => 'Diapers', 'price' => 1450, 'sale' => 1320, 'unit' => '52 pcs', 'img' => 'baby sleeping', 'variants' => ['Small (52 pcs)|1450|1320', 'Medium (44 pcs)|1450|1320', 'Large (36 pcs)|1450|1320'], 'flags' => ['featured', 'hot']],
+            ['name' => 'Anti-Colic Feeding Bottle', 'sub' => 'Feeding', 'price' => 650, 'sale' => null, 'unit' => '260 ml', 'img' => 'baby bottle'],
+            ['name' => 'Baby Gentle Lotion', 'sub' => 'Baby Skin Care', 'price' => 520, 'sale' => 470, 'unit' => '200 ml', 'img' => 'baby bath', 'flags' => ['new']],
+            ['name' => 'Rice Cereal Baby Food', 'sub' => 'Baby Food', 'price' => 480, 'sale' => null, 'unit' => '300 gm', 'img' => 'baby eating'],
+        ],
+    ],
+    [
+        'name' => 'Pahari Products', 'slug' => 'pahari-products', 'icon' => 'mountain', 'home' => true,
+        'tagline' => 'From the Chittagong Hill Tracts, straight to you',
+        'subs' => ['Hill Honey', 'Hill Spices', 'Bamboo Crafts', 'Hill Fruits'],
+        'img' => 'bamboo basket',
+        'products' => [
+            ['name' => 'Wild Hill Honey', 'sub' => 'Hill Honey', 'price' => 850, 'sale' => 790, 'unit' => '500 gm', 'img' => 'honeycomb', 'flags' => ['featured', 'hot'], 'variants' => ['500 gm|850|790', '1 kg|1650|1520']],
+            ['name' => 'Bandarban Turmeric Powder', 'sub' => 'Hill Spices', 'price' => 260, 'sale' => null, 'unit' => '250 gm', 'img' => 'turmeric powder', 'flags' => ['new']],
+            ['name' => 'Handwoven Bamboo Basket', 'sub' => 'Bamboo Crafts', 'price' => 690, 'sale' => 590, 'unit' => '1 pc', 'img' => 'bamboo basket'],
+            ['name' => 'Hill Bird Eye Chilli', 'sub' => 'Hill Spices', 'price' => 180, 'sale' => null, 'unit' => '100 gm', 'img' => 'red chili'],
+        ],
+    ],
+    [
+        'name' => 'Crockeries', 'slug' => 'crockeries', 'icon' => 'cup', 'home' => false,
+        'tagline' => 'Dinnerware and glass for the family table',
+        'subs' => ['Dinner Set', 'Glassware', 'Mugs', 'Serving Bowls'],
+        'img' => 'dinner plates',
+        'products' => [
+            ['name' => 'Bone China Dinner Set 32 Pcs', 'sub' => 'Dinner Set', 'price' => 9800, 'sale' => 8450, 'unit' => '32 pcs', 'img' => 'dinner plates', 'flags' => ['featured']],
+            ['name' => 'Crystal Glass Set of 6', 'sub' => 'Glassware', 'price' => 1450, 'sale' => null, 'unit' => '6 pcs', 'img' => 'drinking glasses'],
+            ['name' => 'Ceramic Coffee Mug Pair', 'sub' => 'Mugs', 'price' => 650, 'sale' => 550, 'unit' => '2 pcs', 'img' => 'ceramic mug', 'flags' => ['new']],
+        ],
+    ],
+    [
+        'name' => 'Restaurant', 'slug' => 'restaurant', 'icon' => 'fork', 'home' => false,
+        'tagline' => 'Fresh from partner kitchens, delivered hot',
+        'subs' => ['Biryani', 'Kebab', 'Desserts'],
+        'img' => 'biryani',
+        'products' => [
+            ['name' => 'Mutton Kacchi Biryani', 'sub' => 'Biryani', 'price' => 420, 'sale' => 390, 'unit' => '1 plate', 'img' => 'biryani', 'variants' => ['Half|420|390', 'Full|780|720'], 'flags' => ['hot']],
+            ['name' => 'Chicken Tikka Kebab', 'sub' => 'Kebab', 'price' => 320, 'sale' => null, 'unit' => '6 pcs', 'img' => 'chicken tikka'],
+            ['name' => 'Shahe Firni', 'sub' => 'Desserts', 'price' => 150, 'sale' => null, 'unit' => '1 bowl', 'img' => 'dessert bowl', 'flags' => ['new']],
+        ],
+    ],
+    [
+        'name' => 'Fish & Meat', 'slug' => 'fish-meat', 'icon' => 'fish', 'home' => true,
+        'tagline' => 'Cleaned, cut and cold chain delivered',
+        'subs' => ['Fish', 'Beef', 'Mutton', 'Chicken'],
+        'img' => 'fresh fish',
+        'products' => [
+            ['name' => 'Padma Hilsa Fish', 'sub' => 'Fish', 'price' => 1650, 'sale' => 1550, 'unit' => '1 kg', 'img' => 'hilsa fish', 'flags' => ['featured', 'hot'], 'variants' => ['800 gm to 1 kg|1650|1550', '1.2 kg and up|2100|1980']],
+            ['name' => 'Golda Chingri (Prawn)', 'sub' => 'Fish', 'price' => 1350, 'sale' => null, 'unit' => '1 kg', 'img' => 'prawns'],
+            ['name' => 'Deshi Beef Bone-in', 'sub' => 'Beef', 'price' => 780, 'sale' => 750, 'unit' => '1 kg', 'img' => 'raw beef', 'variants' => ['1 kg|780|750', '2 kg|1550|1480']],
+            ['name' => 'Black Bengal Mutton', 'sub' => 'Mutton', 'price' => 1150, 'sale' => null, 'unit' => '1 kg', 'img' => 'raw lamb meat'],
+            ['name' => 'Farm Fresh Whole Chicken', 'sub' => 'Chicken', 'price' => 340, 'sale' => 320, 'unit' => '1 kg', 'img' => 'raw chicken', 'flags' => ['new']],
+        ],
+    ],
+    [
+        'name' => 'Imported Products', 'slug' => 'imported-products', 'icon' => 'globe', 'home' => true,
+        'tagline' => 'Chocolates, snacks and favourites from abroad',
+        'subs' => ['Chocolates', 'Snacks', 'Beverages', 'Cosmetics'],
+        'img' => 'chocolate bars',
+        'products' => [
+            ['name' => 'Belgian Dark Chocolate', 'sub' => 'Chocolates', 'price' => 650, 'sale' => 590, 'unit' => '200 gm', 'img' => 'dark chocolate', 'flags' => ['featured', 'hot'], 'brand' => 'Imported'],
+            ['name' => 'Turkish Hazelnut Spread', 'sub' => 'Snacks', 'price' => 890, 'sale' => null, 'unit' => '400 gm', 'img' => 'hazelnuts', 'flags' => ['new']],
+            ['name' => 'Japanese Matcha Powder', 'sub' => 'Beverages', 'price' => 1450, 'sale' => 1290, 'unit' => '100 gm', 'img' => 'matcha powder'],
+            ['name' => 'Korean Sheet Mask Set', 'sub' => 'Cosmetics', 'price' => 950, 'sale' => 820, 'unit' => '10 pcs', 'img' => 'skincare'],
+        ],
+    ],
+];

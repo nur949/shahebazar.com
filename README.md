@@ -162,5 +162,5 @@ docs/screenshots/            Images used in this README
 ---
 
 <p align="center">
-  <sub>Developed by <a href="https://faraitltd.com">Fara IT Fusion Ltd.</a></sub>
+  <sub>Developed by <a href="https://github.com/nur949">Nur.</a></sub>
 </p>
